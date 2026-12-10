@@ -7,7 +7,7 @@ CodeStart is a beginner-friendly IT education website. It continues the same thr
 - `about.html` — About us and contact form
 
 ## How to run
-Open `index.html` in a browser. For the GitHub Pages version, upload the project folders and files to the same repository while preserving their structure.
+Open `index.html` in a browser. For the GitHub Pages version, upload the project folders and files to the same repository while preserving their structure or you can see the web project https://groupproject-web.netlify.app/
 
 ## Midterm 2 features
 
