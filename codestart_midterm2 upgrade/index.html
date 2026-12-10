@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CodeStart offers beginner-friendly online IT courses with mentor support.">
+  <title>Home | CodeStart</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/common.js" defer></script>
+</head>
+<body class="min-h-screen flex flex-col">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">CodeStart</a>
+      <input type="checkbox" id="burger" class="menu-checkbox">
+      <label for="burger" class="burger-button" aria-label="Toggle navigation" aria-controls="site-menu">☰</label>
+      <nav id="site-menu" class="site-menu" aria-label="Main navigation">
+        <a href="index.html" class="nav-link active" aria-current="page">Home</a>
+        <a href="courses.html" class="nav-link">Courses</a>
+        <a href="about.html" class="nav-link">About us</a>
+      </nav>
+      <button type="button" class="theme-button" id="theme-toggle" aria-label="Switch color theme">☾ Theme</button>
+    </div>
+  </header>
+
+  <main class="flex-grow">
+    <section class="hero">
+      <h1>Start your IT career today</h1>
+      <p>Online IT courses for beginners. Learn step by step with mentors and real projects.</p>
+      <a href="courses.html" class="btn">Browse courses</a>
+    </section>
+
+    <section class="container section-space">
+      <h2 class="section-title">Popular courses</h2>
+      <div class="card-grid">
+        <article class="card">
+          <div class="thumb" aria-hidden="true">🌐</div>
+          <h3>Web Development</h3>
+          <p>Learn HTML, CSS and JavaScript and build real websites.</p>
+          <a href="courses.html#web" class="text-link">Learn more</a>
+        </article>
+        <article class="card">
+          <div class="thumb" aria-hidden="true">🐍</div>
+          <h3>Python Basics</h3>
+          <p>Start programming with the friendly Python language.</p>
+          <a href="courses.html#python" class="text-link">Learn more</a>
+        </article>
+        <article class="card">
+          <div class="thumb" aria-hidden="true">🎨</div>
+          <h3>UI/UX Design</h3>
+          <p>Design clear, good-looking interfaces in Figma.</p>
+          <a href="courses.html#design" class="text-link">Learn more</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="stats-section">
+      <h2 class="sr-only">Our numbers</h2>
+      <div class="container stats-grid">
+        <div><p class="stat-number">5,000+</p><p>Students</p></div>
+        <div><p class="stat-number">30</p><p>Courses</p></div>
+        <div><p class="stat-number">40</p><p>Mentors</p></div>
+        <div><p class="stat-number">92%</p><p>Find a job</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><h2>Contacts</h2><p>amina.mustafa@narxoz.kz</p><p>+7 705 170 18 86</p><p>Oraza Zhandosova 55, Almaty</p></div>
+      <div><h2>Pages</h2><a href="index.html">Home</a><a href="courses.html">Courses</a><a href="about.html">About us</a></div>
+      <div><h2>Social</h2><a href="#">Instagram</a><a href="#">YouTube</a><a href="#">Telegram</a></div>
+    </div>
+    <p class="copyright">© 2026 CodeStart. All rights reserved.</p>
+  </footer>
+</body>
+</html>

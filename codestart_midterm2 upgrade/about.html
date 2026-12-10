@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about CodeStart, meet our mentors and contact our team.">
+  <title>About us | CodeStart</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/common.js" defer></script>
+  <script src="js/about.js" defer></script>
+</head>
+<body class="min-h-screen flex flex-col">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">CodeStart</a>
+      <input type="checkbox" id="burger" class="menu-checkbox">
+      <label for="burger" class="burger-button" aria-label="Toggle navigation" aria-controls="site-menu">☰</label>
+      <nav id="site-menu" class="site-menu" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="courses.html" class="nav-link">Courses</a>
+        <a href="about.html" class="nav-link active" aria-current="page">About us</a>
+      </nav>
+      <button type="button" class="theme-button" id="theme-toggle" aria-label="Switch color theme">☾ Theme</button>
+    </div>
+  </header>
+
+  <main class="flex-grow">
+    <section class="container section-space">
+      <div class="about-intro">
+        <div class="about-illustration" aria-hidden="true">💻</div>
+        <div>
+          <h1 class="page-title">About CodeStart</h1>
+          <p>We started in 2020 to make IT education simple and affordable.</p>
+          <p>Our mentors work in the industry and help every student reach their first job.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="team-section">
+      <div class="container section-space">
+        <h2 class="section-title">Our team</h2>
+        <div class="team-grid">
+          <article class="team-card"><span>👩‍💻</span><div><h3>Kanat Dosanov</h3><p>Web mentor</p></div></article>
+          <article class="team-card"><span>👨‍💻</span><div><h3>Andrey Ivanov</h3><p>Python mentor</p></div></article>
+          <article class="team-card"><span>🎨</span><div><h3>Aizhan Kanet</h3><p>Design mentor</p></div></article>
+          <article class="team-card"><span>🧑‍🏫</span><div><h3>Sabina Madibek</h3><p>Career coach</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="container section-space">
+      <div class="contact-grid">
+        <div>
+          <h2 class="section-title left-title">Contact us</h2>
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" class="form-control" autocomplete="name" required>
+              <small class="field-error" id="name-error"></small>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" class="form-control" autocomplete="email" required>
+              <small class="field-error" id="email-error"></small>
+            </div>
+            <div class="form-group">
+              <label for="course">Course of interest</label>
+              <select id="course" name="course" class="form-control" required>
+                <option value="">Choose a course</option>
+                <option value="Web Development">Web Development</option>
+                <option value="Python Basics">Python Basics</option>
+                <option value="UI/UX Design">UI/UX Design</option>
+                <option value="Other">Other</option>
+              </select>
+              <small class="field-error" id="course-error"></small>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" maxlength="300" class="form-control" required></textarea>
+              <div class="counter-row"><small id="message-count" aria-live="polite">0 / 300</small></div>
+              <small class="field-error" id="message-error"></small>
+            </div>
+            <button type="submit" class="btn">Send message</button>
+            <p id="form-success" class="success-message" role="status" hidden>Thank you! Your message has been checked successfully. We will contact you soon.</p>
+            <p id="form-error" class="form-error" role="alert" hidden>Please correct the fields marked above.</p>
+          </form>
+        </div>
+        <address class="contact-details">
+          <h2>Find us</h2>
+          <p>Oraza Zhandosova 55, Almaty</p>
+          <p><a href="mailto:amina.mustafa@narxoz.kz">amina.mustafa@narxoz.kz</a></p>
+          <p><a href="tel:+77051701886">+7 705 170 18 86</a></p>
+          <p>Mon–Fri, 9:00–18:00</p>
+        </address>
+      </div>
+    </section>
+
+    <section class="faq-section">
+      <div class="container narrow-container section-space">
+        <h2 class="section-title">Questions</h2>
+        <div class="faq-item">
+          <h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-1">Do I need experience? <span aria-hidden="true">+</span></button></h3>
+          <div class="faq-answer" id="faq-answer-1" hidden><p>No. All our courses start from zero.</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-2">Can I study while working? <span aria-hidden="true">+</span></button></h3>
+          <div class="faq-answer" id="faq-answer-2" hidden><p>Yes. Lessons are recorded and classes are in the evening.</p></div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-3">Is there a refund? <span aria-hidden="true">+</span></button></h3>
+          <div class="faq-answer" id="faq-answer-3" hidden><p>Yes, within the first 14 days.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><h2>Contacts</h2><p>amina.mustafa@narxoz.kz</p><p>+7 705 170 18 86</p><p>Oraza Zhandosova 55, Almaty</p></div>
+      <div><h2>Pages</h2><a href="index.html">Home</a><a href="courses.html">Courses</a><a href="about.html">About us</a></div>
+      <div><h2>Social</h2><a href="#">Instagram</a><a href="#">YouTube</a><a href="#">Telegram</a></div>
+    </div>
+    <p class="copyright">© 2026 CodeStart. All rights reserved.</p>
+  </footer>
+</body>
+</html>
